@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { getPostBySlug, getPost, getAllPosts } from "@/lib/mdx";
 import { MDXContent } from "@/components/blog/MDXContent";
 import { BlogViewCount } from "@/components/blog/BlogViewCount";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { baseOpenGraph, SITE_NAME, TWITTER_HANDLE } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -68,18 +69,15 @@ export default async function WritingEntryPage({ params }: Params) {
   return (
     <div className="px-6 pb-24">
       <article className="mx-auto max-w-2xl pt-14">
-        <Link
-          href="/writing"
-          className="group inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
-        >
-          <ArrowLeft
-            className="size-3.5 transition-transform group-hover:-translate-x-0.5"
-            aria-hidden="true"
-          />
-          Writing
-        </Link>
+        <Breadcrumbs
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Writing", href: "/writing" },
+            { label: post.title },
+          ]}
+        />
 
-        <header className="mt-8 border-b border-border pb-8">
+        <header className="border-b border-border pb-8">
           <h1 className="text-balance text-3xl font-bold tracking-tight">{post.title}</h1>
           {post.subtitle && (
             <p className="mt-3 text-pretty text-base leading-relaxed text-muted-foreground">

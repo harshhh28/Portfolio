@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { CodeBlock } from "@/components/blog/CodeBlock";
+import { Mermaid } from "@/components/blog/Mermaid";
 
 const bodyText = "text-[15px] leading-7 text-foreground/85";
 
@@ -95,11 +96,25 @@ export const MDXComponents = {
       />
     );
   },
-  pre: ({ className, children, ...props }: React.HTMLAttributes<HTMLPreElement>) => (
-    <CodeBlock className={className} {...props}>
-      {children}
-    </CodeBlock>
-  ),
+  pre: ({ className, children, ...props }: React.HTMLAttributes<HTMLPreElement>) => {
+    const codeElement = children as React.ReactElement<{
+      className?: string;
+      children?: React.ReactNode;
+    }> | null;
+    const codeClassName = codeElement?.props?.className ?? "";
+
+    if (codeClassName.includes("language-mermaid")) {
+      const raw = codeElement?.props?.children;
+      const chart = Array.isArray(raw) ? raw.join("") : String(raw ?? "");
+      return <Mermaid chart={chart} />;
+    }
+
+    return (
+      <CodeBlock className={className} {...props}>
+        {children}
+      </CodeBlock>
+    );
+  },
   hr: ({ ...props }: React.HTMLAttributes<HTMLHRElement>) => (
     <hr className="my-10 border-border" {...props} />
   ),

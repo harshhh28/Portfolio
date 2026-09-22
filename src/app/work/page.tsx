@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { PROJECTS } from "@/data/projects";
 import { SOCIALS } from "@/data/socials";
 import ProjectCard from "@/components/projects/ProjectCard";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { baseOpenGraph } from "@/lib/site";
 
 const description = "Selected projects: live products, experiments, and open source.";
@@ -20,6 +21,7 @@ export default function WorkPage() {
   return (
     <div className="mx-auto min-h-screen max-w-2xl px-6 pb-20">
       <header className="pb-8 pt-14">
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Work" }]} />
         <h1 className="text-[17px] font-semibold">Selected work</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Things I&apos;ve built and shipped, with source and demos.

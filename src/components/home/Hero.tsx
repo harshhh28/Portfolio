@@ -21,7 +21,7 @@ const Hero = () => {
           aria-hidden="true"
         />
         <span>
-          Currently {current.title} at {current.organization}, {current.location}
+          Currently {current.title} at {current.organization}
         </span>
       </p>
 

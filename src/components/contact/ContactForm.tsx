@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { cn } from "@/lib/utils";
 import { SOCIALS } from "@/data/socials";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 const LIMITS = { name: 100, email: 254, message: 5000 };
 
@@ -75,6 +76,7 @@ export const ContactForm = () => {
   return (
     <div className="mx-auto min-h-screen max-w-2xl px-6 pb-20">
       <header className="pb-8 pt-14">
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Contact" }]} />
         <h1 className="text-[17px] font-semibold">Contact</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Best reached here. I usually reply within a day.
