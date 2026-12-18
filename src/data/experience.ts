@@ -9,11 +9,13 @@ export const EXPERIENCE: Experience[] = [
     duration: "May 2026 - Present",
     location: "Gurugram, India",
     description:
-      "Embedded with UnifyApps' enterprise clients, building automation workflows and AI agents directly against real production data.",
+      "Building and shipping production systems for enterprise clients, from discovery and design through UAT, go-live, and support.",
     highlights: [
-      "Leading the agent and workflow build-out for the Bayer engagement.",
-      "Designing pipelines that ingest, transform, and reconcile hundreds of thousands of records.",
-      "Turning ambiguous business processes into dependable automated systems.",
+      "Sole engineer on a live supply-chain control tower serving 107 business users at ~15K automation runs a day.",
+      "Integrated Blue Yonder TMS over SFTP/XML and SOAP, with webhooks, deduplication, and retries.",
+      "Replaced phone-call tracking with digital proof of delivery, capturing 99.5% of 569 drops.",
+      "Built and piloted a 22-page iOS/Android driver app with geofencing, live ETA, and photo capture.",
+      "Shipped LLM agents and classification pipelines, plus dashboards and one-click PDF reports.",
     ],
   },
   {

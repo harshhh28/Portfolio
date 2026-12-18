@@ -10,6 +10,14 @@ export const PROJECTS: Project[] = [
     tags: ["Go", "SOAP", "WSDL", "MCP", "OpenAPI", "Cobra", "GoReleaser"],
   },
   {
+    title: "agent-carry - Portable AI Coding Sessions (Node.js)",
+    description: "npm CLI and Claude Code plugin that moves coding-agent sessions between machines and folders. Rewrites project paths on import, merges by record UUID so repeat imports are safe, redacts credential-shaped strings on export, and supports AES-256-GCM encrypted bundles and shared-folder sync.",
+    github: "https://github.com/harshhh28/agent-carry",
+    demo: "https://www.npmjs.com/package/agent-carry",
+    demoLabel: "npm",
+    tags: ["Node.js", "JavaScript", "CLI", "Claude Code", "AES-256-GCM"],
+  },
+  {
     title: "git-as-life-log - Personal History Tracker (Python)",
     description: "Telegram-bot journal where git itself is the database: CrewAI agents parse free-text notes into dated Markdown with YAML front-matter, generate daily/weekly/monthly summaries, answer natural-language questions via a hybrid deterministic + embedding-based RAG search, and self-heal missing or malformed entries, committing every change to git as the source of truth.",
     github: "https://github.com/harshhh28/git-as-life-log",
@@ -19,7 +27,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "HIA - Health Insights Agent (Python)",
-    description: "Healthcare platform (550+ users) with multi-model cascade (Llama-4/3.3/3.1), analyzing 750+ reports. Retrieval-augmented (RAG) conversational AI using a FAISS vector index and Hugging Face (HF) embeddings; secure auth, session management, rate limiting (15/day), PDF parsing (up to 20MB) with Supabase. Won global Streamlit Connect Challenge; 100+ stars, 50+ forks on GitHub.",
+    description: "Healthcare platform (550+ users) with multi-model cascade (Llama-4/3.3/3.1), analyzing 750+ reports. Retrieval-augmented (RAG) conversational AI using a FAISS vector index and Hugging Face (HF) embeddings; secure auth, session management, rate limiting (15/day), PDF parsing (up to 20MB) with Supabase. Won global Streamlit Connect Challenge; 240+ stars, 95+ forks on GitHub.",
     github: "https://github.com/harshhh28/hia",
     demo: "https://hiahealth.streamlit.app",
     tags: ["Python", "Streamlit", "Groq", "Supabase", "LangChain", "FAISS", "Llama"],
