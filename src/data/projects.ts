@@ -2,20 +2,20 @@ import type { Project } from "@/types";
 
 export const PROJECTS: Project[] = [
   {
-    title: "soapbridge - SOAP-to-Agent Gateway (Go)",
-    description: "CLI that parses a legacy SOAP/WSDL service once and generates a standalone gateway exposing every operation as REST, an MCP tool server, and an OpenAPI 3.0 spec, all from a single shared model so the three surfaces can't drift apart. Includes a WSDL-driven mock SOAP backend for zero-dependency testing and a GoReleaser + Homebrew release pipeline.",
-    github: "https://github.com/harshhh28/soapbridge",
-    demo: "https://github.com/harshhh28/soapbridge#quickstart",
-    demoLabel: "Docs",
-    tags: ["Go", "SOAP", "WSDL", "MCP", "OpenAPI", "Cobra", "GoReleaser"],
-  },
-  {
     title: "agent-carry - Portable AI Coding Sessions (Node.js)",
     description: "npm CLI and Claude Code plugin that moves coding-agent sessions between machines and folders. Rewrites project paths on import, merges by record UUID so repeat imports are safe, redacts credential-shaped strings on export, and supports AES-256-GCM encrypted bundles and shared-folder sync.",
     github: "https://github.com/harshhh28/agent-carry",
     demo: "https://www.npmjs.com/package/agent-carry",
     demoLabel: "npm",
     tags: ["Node.js", "JavaScript", "CLI", "Claude Code", "AES-256-GCM"],
+  },
+  {
+    title: "soapbridge - SOAP-to-Agent Gateway (Go)",
+    description: "CLI that parses a legacy SOAP/WSDL service once and generates a standalone gateway exposing every operation as REST, an MCP tool server, and an OpenAPI 3.0 spec, all from a single shared model so the three surfaces can't drift apart. Includes a WSDL-driven mock SOAP backend for zero-dependency testing and a GoReleaser + Homebrew release pipeline.",
+    github: "https://github.com/harshhh28/soapbridge",
+    demo: "https://github.com/harshhh28/soapbridge#quickstart",
+    demoLabel: "Docs",
+    tags: ["Go", "SOAP", "WSDL", "MCP", "OpenAPI", "Cobra", "GoReleaser"],
   },
   {
     title: "git-as-life-log - Personal History Tracker (Python)",
